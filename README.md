@@ -7,7 +7,7 @@ This dataset is constructed from real-world AIS data, specifically designed for 
 
 ## Repository Structure
 This repository contains the following:
-- `Datasets`: Links to the cleaned and filtered AIS datasets.
+- `Datasets`: Links to the cleaned and filtered AIS datasets (to be released).
 
 - ## Acknowledgments
 Thanks to [Marine Cadastre Hub](https://marinecadastre.gov/) for providing the raw AIS data, and thank you all for your interest in this work!
